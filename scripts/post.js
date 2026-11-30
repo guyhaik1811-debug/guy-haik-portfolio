@@ -29,6 +29,38 @@ async function renderMath(container) {
   });
 }
 
+
+// Posts that should not get Article structured data (off-topic for the site's main subject).
+const NO_ARTICLE_SCHEMA = new Set([
+  "how-to-practice-guitar",
+  "what-to-expect-private-guitar-lesson",
+]);
+
+function addArticleSchema(post, slug) {
+  if (NO_ARTICLE_SCHEMA.has(slug) || !post.publishedAt || post.publishedAt.startsWith("1970")) {
+    return;
+  }
+
+  const url = `https://guyhaik.com/post.html?slug=${encodeURIComponent(slug)}`;
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    datePublished: post.publishedAt.slice(0, 10),
+    author: { "@type": "Person", "@id": "https://guyhaik.com/#person", name: "Guy Haik", url: "https://guyhaik.com/" },
+    mainEntityOfPage: url,
+    inLanguage: "en",
+  };
+  if (post.summary) {
+    data.description = post.summary;
+  }
+
+  const tag = document.createElement("script");
+  tag.type = "application/ld+json";
+  tag.textContent = JSON.stringify(data);
+  document.head.appendChild(tag);
+}
+
 async function initPostPage() {
   initSite("");
 
@@ -46,6 +78,7 @@ async function initPostPage() {
     const post = await loadPostBySlug(slug);
     document.title = `${post.title} | Guy Haik`;
     container.innerHTML = renderFullPost(post);
+    addArticleSchema(post, slug);
     await renderMath(container);
   } catch (error) {
     console.error(error);
