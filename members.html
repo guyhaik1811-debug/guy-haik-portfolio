@@ -76,7 +76,7 @@
       .mb-card:hover, .mb-card:focus-visible { transform: translateY(-2px); box-shadow: var(--shadow); }
       .mb-card:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
       .mb-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-      .mb-card-body { padding: 0.85rem 1rem 1.1rem; }
+      .mb-card-body { display: block; padding: 0.85rem 1rem 1.1rem; }
       .mb-card-body .mb-tag { margin-left: 0; display: inline-block; margin-bottom: 0.45rem; }
       .mb-card h3 { margin: 0 0 0.35rem; font-size: 1.1rem; line-height: 1.3; }
       .mb-card p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
@@ -88,8 +88,10 @@
       @media (min-width: 900px) { .mb-regions { grid-template-columns: repeat(3, 1fr); gap: 1rem; } }
       .mb-region .mb-card-body { padding: 0.6rem 0.8rem 0.8rem; }
       .mb-region h3 { margin: 0; font-size: 1rem; }
-      .mb-region-text { display: flex; align-items: flex-end; min-height: 8rem; background: linear-gradient(135deg, var(--surface-strong, #fff), rgba(127,127,127,0.12)); }
+      .mb-region-text { position: relative; display: flex; align-items: flex-end; min-height: 8rem; background: linear-gradient(135deg, var(--surface-strong, #fff), rgba(127,127,127,0.12)); }
       .mb-regions + .mb-notice { margin-top: 1.5rem; }
+      .mb-region-ico { position: absolute; top: 0.9rem; left: 0.9rem; font-size: 1.6rem; color: var(--muted); opacity: 0.6; }
+      @media (max-width: 599px) { .mb-start .mb-card img { aspect-ratio: 2 / 1; } }
       @media (min-width: 1400px) { .mb-browse { position: relative; } }
       @media (max-width: 599px) {
         .mb-hero { padding-top: 6rem; }
@@ -147,7 +149,7 @@
 <li><a class="mb-card mb-region" href="#region-middle-east"><img src="region-middle-east.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">2 guides, 1 diary</span><h3>Middle East</h3></span></a></li>
 <li><a class="mb-card mb-region" href="#region-southeast-asia"><img src="region-southeast-asia.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">4 guides, 5 diaries</span><h3>Southeast Asia</h3></span></a></li>
 <li><a class="mb-card mb-region" href="#region-east-asia"><img src="region-east-asia.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">36 guides</span><h3>East Asia</h3></span></a></li>
-<li><a class="mb-card mb-region mb-region-text" href="#region-oceania"><span class="mb-card-body"><span class="mb-tag">1 guide</span><h3>Oceania</h3></span></a></li>
+<li><a class="mb-card mb-region mb-region-text" href="#region-oceania"><i class="fa-solid fa-globe mb-region-ico" aria-hidden="true"></i><span class="mb-card-body"><span class="mb-tag">1 guide</span><h3>Oceania</h3></span></a></li>
           </ul>
 
           <p class="mb-notice">Every chapter is marked as a Guide or a Diary. A guide has decisions, prices and recommendations. A diary is my account of what happened, with what I do not remember. The full chapters open to members soon, and the free samples are open to read now.</p>
