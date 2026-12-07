@@ -64,6 +64,8 @@
         .mb-side-r { display: block; position: absolute; top: 0; left: calc(100% + 110px); width: 280px; height: 260px; object-fit: cover; object-position: 55% center; border-radius: 16px; opacity: 0.38; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
       }
       .mb-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin: 0 0 0.5rem; }
+      .mb-textlink { margin: 0.25rem 0 0; font-size: 0.95rem; }
+      .mb-textlink a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
       .mb-start { max-width: 980px; margin: 2rem auto 0; scroll-margin-top: 5rem; }
       .mb-start h2, .mb-browse h2 { text-align: center; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.15; margin: 0 0 0.4rem; }
       .mb-sub { text-align: center; color: var(--muted); max-width: 560px; margin: 0 auto 1.25rem; }
@@ -108,10 +110,10 @@
             </p>
             <div class="mb-actions">
               <a class="btn btn-primary" href="#start">Read a free sample</a>
-              <a class="btn btn-secondary" href="#browse">Browse everything</a>
               <a class="btn btn-primary" id="join-btn-top" href="#" target="_blank" rel="noopener noreferrer" hidden>Join</a>
-              <a class="btn btn-primary" id="waitlist-btn-top" href="#" target="_blank" rel="noopener noreferrer" hidden>Get notified when members open</a>
+              <a class="btn btn-secondary" id="waitlist-btn-top" href="#" target="_blank" rel="noopener noreferrer" hidden>Get notified when members open</a>
             </div>
+            <p class="mb-textlink"><a href="#browse">Or browse everything</a></p>
           </div>
 
           <section class="mb-start" id="start" aria-labelledby="start-h">
