@@ -56,7 +56,7 @@
       .mb-wrap { position: relative; }
       .mb-side { display: none; }
       @media (min-width: 1400px) {
-        .mb-side { display: block; position: absolute; top: 21rem; left: calc(50% - 660px); width: 220px; height: 300px; object-fit: cover; border-radius: 16px; opacity: 0.38; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
+        .mb-side { display: block; position: absolute; top: 7rem; left: calc(50% - 660px); width: 220px; height: 300px; object-fit: cover; border-radius: 16px; opacity: 0.38; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
       }
       .mb-side-r { display: none; }
       @media (min-width: 1400px) {
@@ -84,6 +84,7 @@
       @media (min-width: 600px) { .mb-coffee-card { grid-template-columns: 5fr 7fr; align-items: stretch; } .mb-coffee-card img { height: 100%; aspect-ratio: auto; } }
       .mb-coffee-card .mb-card-body { align-self: center; padding: 1rem 1.25rem; }
       .mb-browse { margin: 2.5rem auto 0; }
+      @media (min-width: 1400px) { .mb-browse { position: relative; } }
       @media (max-width: 599px) {
         .mb-hero { padding-top: 6rem; }
         .mb-tree { padding: 0.3rem; }
@@ -100,7 +101,6 @@
       <header id="site-header"></header>
       <main class="page">
         <div class="mb-wrap">
-          <img class="mb-side" src="lima-backpack.jpg" alt="" aria-hidden="true" loading="lazy" />
           <div class="mb-hero">
             <p class="eyebrow">Members</p>
             <h1>First-person guides</h1>
@@ -131,6 +131,7 @@
           </section>
 
           <section class="mb-browse" id="browse" aria-labelledby="browse-h">
+            <img class="mb-side" src="lima-backpack.jpg" alt="" aria-hidden="true" loading="lazy" />
             <h2 id="browse-h">Browse everything</h2>
           </section>
 
