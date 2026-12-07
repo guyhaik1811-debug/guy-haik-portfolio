@@ -63,6 +63,33 @@
         #coffee, #calisthenics { position: relative; }
         .mb-side-r { display: block; position: absolute; top: 0; left: calc(100% + 110px); width: 280px; height: 260px; object-fit: cover; object-position: 55% center; border-radius: 16px; opacity: 0.38; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
       }
+      .mb-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin: 0 0 0.5rem; }
+      .mb-start { max-width: 980px; margin: 2rem auto 0; scroll-margin-top: 5rem; }
+      .mb-start h2, .mb-browse h2 { text-align: center; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.15; margin: 0 0 0.4rem; }
+      .mb-sub { text-align: center; color: var(--muted); max-width: 560px; margin: 0 auto 1.25rem; }
+      .mb-cards { display: grid; grid-template-columns: 1fr; gap: 1rem; list-style: none; padding: 0; margin: 0; }
+      @media (min-width: 600px) { .mb-cards { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 900px) { .mb-cards { grid-template-columns: repeat(3, 1fr); } }
+      .mb-card { display: block; height: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-strong, #fff); color: inherit; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+      .mb-card:hover, .mb-card:focus-visible { transform: translateY(-2px); box-shadow: var(--shadow); }
+      .mb-card:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+      .mb-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+      .mb-card-body { padding: 0.85rem 1rem 1.1rem; }
+      .mb-card-body .mb-tag { margin-left: 0; display: inline-block; margin-bottom: 0.45rem; }
+      .mb-card h3 { margin: 0 0 0.35rem; font-size: 1.1rem; line-height: 1.3; }
+      .mb-card p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+      .mb-coffee-card { display: grid; grid-template-columns: 1fr; margin-top: 1rem; }
+      @media (min-width: 600px) { .mb-coffee-card { grid-template-columns: 5fr 7fr; align-items: stretch; } .mb-coffee-card img { height: 100%; aspect-ratio: auto; } }
+      .mb-coffee-card .mb-card-body { align-self: center; padding: 1rem 1.25rem; }
+      .mb-browse { margin: 2.5rem auto 0; }
+      @media (max-width: 599px) {
+        .mb-hero { padding-top: 6rem; }
+        .mb-tree { padding: 0.3rem; }
+        .mb-tree summary { padding: 0.7rem 0.4rem; }
+        .mb-kids { margin-left: 0.25rem; padding-left: 0.25rem; }
+        .mb-leaf { padding: 0.6rem 0.4rem; }
+        .mb-brief { margin: -0.2rem 0.4rem 0.5rem 1.9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+      }
       [hidden] { display: none !important; }
     </style>
   </head>
@@ -79,7 +106,31 @@
               Practical, honest guides from things I actually do: where I travelled, the coffee shops I recommend, and how I train.
               No filler, no affiliate lists: what worked, what didn't, and what I would do differently.
             </p>
+            <div class="mb-actions">
+              <a class="btn btn-primary" href="#start">Read a free sample</a>
+              <a class="btn btn-secondary" href="#browse">Browse everything</a>
+              <a class="btn btn-primary" id="join-btn-top" href="#" target="_blank" rel="noopener noreferrer" hidden>Join</a>
+              <a class="btn btn-primary" id="waitlist-btn-top" href="#" target="_blank" rel="noopener noreferrer" hidden>Get notified when members open</a>
+            </div>
           </div>
+
+          <section class="mb-start" id="start" aria-labelledby="start-h">
+            <h2 id="start-h">Start here</h2>
+            <p class="mb-sub">Six free samples, from places and things I have actually done. Each one is open to read now.</p>
+            <ul class="mb-cards">
+              <li><a class="mb-card" href="colombia-medellin.html"><img src="card-medellin.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">Free sample</span><h3>Medellín, Colombia</h3><p>Two free walking tours, one through the historic center and one through Comuna 13, a hostel and a dance, with what the tours and the neighbourhood look like today.</p></span></a></li>
+              <li><a class="mb-card" href="thailand-krabi-2019.html"><img src="card-krabi.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">Free sample</span><h3>Krabi and Railay, Thailand</h3><p>Four nights in September 2019: Ao Nang beach, a day on Railay with a rope climb to a lagoon, the Krabi Walking Street market and the way to the Phi Phi ferry, with a table of current prices and my advice.</p></span></a></li>
+              <li><a class="mb-card" href="peru-pastoruri.html"><img src="card-pastoruri.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">Free sample</span><h3>Pastoruri Glacier, Peru</h3><p>A day trip to the glacier, with prices and access in a dated box, a note on how much ice is left, and what I would do differently.</p></span></a></li>
+              <li><a class="mb-card" href="kagoshima-27-august-what-to-check.html"><img src="card-kagoshima.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">Free sample</span><h3>Kagoshima and Sakurajima, Japan</h3><p>27 August 2024: a closed café, the Sakurajima ferry and Sabo Center, a white arch bridge and the day before Typhoon Shanshan, with what to check.</p></span></a></li>
+              <li><a class="mb-card" href="australia-transit-visa-hangzhou-israeli-what-to-check.html"><img src="card-hangzhou.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">Free sample</span><h3>Stopped in Hangzhou, China</h3><p>21&#8211;22 September 2024: stopped at the airport for an Australian transit visa I did not have, a night in the airport, a free flight to Auckland, and what to check before booking a connection.</p></span></a></li>
+              <li><a class="mb-card" href="lost-passport-japan-israeli-what-to-check.html"><img src="card-passport.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">Free sample</span><h3>Losing a passport in Japan</h3><p>27 August to 18 September 2024: a passport left in a Kumamoto restaurant, the police report in Tokyo, the post, the embassy and the fees in yen, with what to check.</p></span></a></li>
+            </ul>
+            <a class="mb-card mb-coffee-card" href="#coffee"><img src="card-coffee.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">13 guides</span><h3>Coffee</h3><p>Coffee shops I have been to and would go back to, with hours, prices and what I could not confirm.</p></span></a>
+          </section>
+
+          <section class="mb-browse" id="browse" aria-labelledby="browse-h">
+            <h2 id="browse-h">Browse everything</h2>
+          </section>
 
           <p class="mb-notice">Every chapter is marked as a Guide or a Diary. A guide has decisions, prices and recommendations. A diary is my account of what happened, with what I do not remember. The full chapters open to members soon, and the free samples are open to read now.</p>
 
@@ -650,6 +701,8 @@
       if (!show("join-btn", m.joinUrl)) {
         if (!show("waitlist-btn", m.waitlistUrl)) document.getElementById("soon-note").hidden = false;
       }
+      show("join-btn-top", m.joinUrl);
+      show("waitlist-btn-top", m.waitlistUrl);
       if (m.sampleUrl) document.querySelector("[data-sample-link]").href = m.sampleUrl;
       const openTarget = () => {
         document.querySelectorAll(".mb-flash").forEach((e) => e.classList.remove("mb-flash"));
@@ -673,7 +726,7 @@
       };
       openTarget();
       window.addEventListener("hashchange", openTarget);
-      [["waitlist-btn", "waitlist_click"], ["join-btn", "join_click"]].forEach(([id, name]) => {
+      [["waitlist-btn", "waitlist_click"], ["join-btn", "join_click"], ["waitlist-btn-top", "waitlist_click"], ["join-btn-top", "join_click"]].forEach(([id, name]) => {
         document.getElementById(id).addEventListener("click", () => { if (typeof gtag === "function") gtag("event", name); });
       });
     </script>
