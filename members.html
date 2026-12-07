@@ -56,7 +56,7 @@
       .mb-wrap { position: relative; }
       .mb-side { display: none; }
       @media (min-width: 1400px) {
-        .mb-side { display: block; position: absolute; top: 7rem; left: calc(50% - 660px); width: 220px; height: 300px; object-fit: cover; border-radius: 16px; opacity: 0.38; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
+        .mb-side { display: block; position: absolute; top: 1rem; right: calc(100% + 100px); width: 220px; height: 300px; object-fit: cover; border-radius: 16px; opacity: 0.38; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
       }
       .mb-side-r { display: none; }
       @media (min-width: 1400px) {
@@ -92,7 +92,7 @@
       .mb-regions + .mb-notice { margin-top: 1.5rem; }
       .mb-region-ico { position: absolute; top: 0.9rem; left: 0.9rem; font-size: 1.6rem; color: var(--muted); opacity: 0.6; }
       @media (max-width: 599px) { .mb-start .mb-card img { aspect-ratio: 2 / 1; } }
-      @media (min-width: 1400px) { .mb-browse { position: relative; } }
+      @media (min-width: 1400px) { .mb-tree { position: relative; } }
       @media (max-width: 599px) {
         .mb-hero { padding-top: 6rem; }
         .mb-tree { padding: 0.3rem; }
@@ -139,7 +139,6 @@
           </section>
 
           <section class="mb-browse" id="browse" aria-labelledby="browse-h">
-            <img class="mb-side" src="lima-backpack.jpg" alt="" aria-hidden="true" loading="lazy" />
             <h2 id="browse-h">Browse everything</h2>
           </section>
 
@@ -155,6 +154,7 @@
           <p class="mb-notice">Every chapter is marked as a Guide or a Diary. A guide has decisions, prices and recommendations. A diary is my account of what happened, with what I do not remember. The full chapters open to members soon, and the free samples are open to read now.</p>
 
           <div class="mb-tree" aria-label="Members content">
+            <img class="mb-side" src="lima-backpack.jpg" alt="" aria-hidden="true" loading="lazy" />
             <details>
               <summary><i class="fa-solid fa-chevron-right mb-arrow"></i><i class="fa-solid fa-plane-departure mb-ico"></i>Journeys<span class="mb-tag">47 guides, 39 diaries</span></summary>
               <div class="mb-kids">
