@@ -259,8 +259,11 @@ em.hb-acc {
   color: var(--copper);
   text-decoration: underline;
   text-underline-offset: 3px;
+  /* larger touch target, layout unchanged */
+  display: inline-block;
+  padding: 0.7rem 0;
+  margin: -0.7rem 0;
 }
-
 .hb-link:hover {
   color: var(--text);
 }
