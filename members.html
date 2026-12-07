@@ -90,6 +90,15 @@
       .mb-region h3 { margin: 0; font-size: 1rem; }
       .mb-region-text { position: relative; display: flex; align-items: flex-end; min-height: 8rem; background: linear-gradient(135deg, var(--surface-strong, #fff), rgba(127,127,127,0.12)); }
       .mb-regions + .mb-notice { margin-top: 1.5rem; }
+      .mb-intent, .mb-regions { max-width: 980px; margin-left: auto; margin-right: auto; }
+      .mb-intent-h { text-align: center; color: var(--muted); margin: 1.5rem auto 0.75rem; font-size: 0.95rem; }
+      .mb-intent-h + .mb-regions { margin-top: 0; }
+      .mb-intent { margin-top: 0; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+      @media (min-width: 900px) { .mb-intent { grid-template-columns: repeat(4, 1fr); gap: 1rem; } }
+      @media (max-width: 599px) {
+        .mb-start .mb-cards { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 0.75rem; padding: 0 0 0.75rem; margin: 0 -1rem; padding-left: 1rem; padding-right: 1rem; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+        .mb-start .mb-cards > li { flex: 0 0 78%; scroll-snap-align: center; }
+      }
       .mb-region-ico { position: absolute; top: 0.9rem; left: 0.9rem; font-size: 1.6rem; color: var(--muted); opacity: 0.6; }
       @media (max-width: 599px) { .mb-start .mb-card img { aspect-ratio: 2 / 1; } }
       @media (min-width: 1400px) { .mb-tree { position: relative; } }
@@ -142,6 +151,15 @@
             <h2 id="browse-h">Browse everything</h2>
           </section>
 
+          <p class="mb-intent-h">What are you planning?</p>
+          <ul class="mb-cards mb-intent" aria-label="Start from what you are planning">
+<li><a class="mb-card mb-region" href="#region-japan"><img src="intent-japan.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">24 guides</span><h3>Going to Japan?</h3></span></a></li>
+<li><a class="mb-card mb-region" href="#region-south-america"><img src="intent-south-america.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">4 guides, 32 diaries</span><h3>Backpacking South America?</h3></span></a></li>
+<li><a class="mb-card mb-region" href="#region-southeast-asia"><img src="intent-southeast-asia.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">4 guides, 5 diaries</span><h3>Heading to Thailand or Vietnam?</h3></span></a></li>
+<li><a class="mb-card mb-region" href="#coffee"><img src="intent-coffee.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">13 guides</span><h3>Looking for good coffee?</h3></span></a></li>
+          </ul>
+
+          <p class="mb-intent-h">Or browse by region.</p>
           <ul class="mb-cards mb-regions" aria-label="Browse by region">
 <li><a class="mb-card mb-region" href="#region-barcelona"><img src="region-barcelona.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">1 diary</span><h3>Barcelona</h3></span></a></li>
 <li><a class="mb-card mb-region" href="#region-south-america"><img src="region-south-america-2.jpg" alt="" loading="lazy" /><span class="mb-card-body"><span class="mb-tag">4 guides, 32 diaries</span><h3>South America</h3></span></a></li>
@@ -486,7 +504,7 @@
                         </div>
                       </div>
                     </details>
-                    <details>
+                    <details id="region-japan">
                       <summary><i class="fa-solid fa-chevron-right mb-arrow"></i><i class="fa-regular fa-flag mb-ico"></i>Japan<span class="mb-tag">24 guides</span></summary>
                       <div class="mb-kids">
                         <div class="mb-item">
