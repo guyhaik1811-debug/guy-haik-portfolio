@@ -37,8 +37,8 @@
       .mb-item { position: relative; }
       .mb-tree details { scroll-margin-top: 6rem; }
       @keyframes mb-flash { 0%, 100% { background: transparent; } 20%, 60% { background: rgba(240, 180, 40, 0.5); } 40%, 80% { background: rgba(240, 180, 40, 0.12); } }
-      .mb-leaf.mb-flash { animation: mb-flash 3s ease-in-out 1; }
-      @media (prefers-reduced-motion: reduce) { .mb-leaf.mb-flash { animation: none; background: rgba(240, 180, 40, 0.4); } }
+      .mb-leaf.mb-flash, .mb-tree summary.mb-flash { animation: mb-flash 3s ease-in-out 1; }
+      @media (prefers-reduced-motion: reduce) { .mb-leaf.mb-flash, .mb-tree summary.mb-flash { animation: none; background: rgba(240, 180, 40, 0.4); } }
       .mb-brief { display: block; margin: -0.25rem 0.6rem 0.5rem 2.5rem; font-size: 0.85rem; line-height: 1.45; color: var(--muted); }
       @media (hover: hover) and (pointer: fine) and (min-width: 760px) {
         .mb-brief { position: absolute; left: 2.2rem; bottom: calc(100% - 4px); z-index: 20; width: max-content; max-width: min(21rem, calc(100% - 3rem)); margin: 0; padding: 0.6rem 0.8rem; background: var(--surface-strong, #fff); color: var(--text); border: 1px solid var(--line-strong, var(--line)); border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s; pointer-events: none; }
@@ -747,6 +747,8 @@
         if (target && target.tagName === "DETAILS") {
           for (let d = target; d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
           target.scrollIntoView();
+          const head = target.querySelector(":scope > summary");
+          if (head) setTimeout(() => { head.classList.remove("mb-flash"); void head.offsetWidth; head.classList.add("mb-flash"); setTimeout(() => head.classList.remove("mb-flash"), 3000); }, 200);
         } else if (target && target.classList.contains("mb-leaf")) {
           for (let d = target.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
           const group = target.closest("details");
@@ -763,6 +765,7 @@
       };
       openTarget();
       window.addEventListener("hashchange", openTarget);
+      document.querySelectorAll(".mb-cards a[href^='#']").forEach((a) => a.addEventListener("click", () => { if (a.getAttribute("href") === location.hash) setTimeout(openTarget, 0); }));
       [["waitlist-btn", "waitlist_click"], ["join-btn", "join_click"], ["waitlist-btn-top", "waitlist_click"], ["join-btn-top", "join_click"]].forEach(([id, name]) => {
         document.getElementById(id).addEventListener("click", () => { if (typeof gtag === "function") gtag("event", name); });
       });
