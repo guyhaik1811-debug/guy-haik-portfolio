@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Guy Haik portfolio site with optional TinaCMS-backed notes.",
   "scripts": {
-    "build:posts": "node scripts/generate-posts-json.mjs",
+    "build:posts": "node scripts/generate-posts-json.mjs && node build-articles.mjs",
     "test": "node --test",
     "tinacms": "tinacms",
     "dev": "npm run build:posts && tinacms dev -c \"python3 -m http.server 8000\"",

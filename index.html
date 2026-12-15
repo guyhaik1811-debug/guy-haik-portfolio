@@ -113,7 +113,7 @@
                 <div class="hb-card-body">
                   <h3>Psychology in everyday life</h3>
                   <p>Notice the emotions, habits, and protective patterns that quietly shape how you move through the world.</p>
-                  <a class="hb-link" href="post.html?slug=how-to-deal-with-an-angry-person">Read the article →</a>
+                  <a class="hb-link" href="articles/how-to-deal-with-an-angry-person.html">Read the article →</a>
                 </div>
               </article>
               <article class="hb-card">
@@ -143,7 +143,7 @@
                 <p class="hb-eyebrow">Featured article</p>
                 <h2 id="featured-title">Why Are We Always Waiting to Start Living?</h2>
                 <p>What we lose when “later” becomes the only time we allow ourselves to enjoy life.</p>
-                <a class="hb-link" href="post.html?slug=why-are-we-always-waiting-to-start-living">Read the article →</a>
+                <a class="hb-link" href="articles/why-are-we-always-waiting-to-start-living.html">Read the article →</a>
               </div>
             </div>
           </div>
@@ -175,6 +175,18 @@
           expHeading.style.visibility = 'visible';
           expHeading.style.opacity = '1';
         }
+      })();
+    </script>
+    <script>
+      // Article links point to the static pages in /articles/ (full text in the HTML, so search engines can read it).
+      (function () {
+        function fix() {
+          document.querySelectorAll('a[href^="post.html?slug="]').forEach(function (a) {
+            a.setAttribute("href", "articles/" + a.getAttribute("href").slice(15) + ".html");
+          });
+        }
+        fix();
+        new MutationObserver(fix).observe(document.documentElement, { childList: true, subtree: true });
       })();
     </script>
   </body>

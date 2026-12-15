@@ -87,5 +87,17 @@
         decorate();
       })();
     </script>
+    <script>
+      // Article links point to the static pages in /articles/ (full text in the HTML, so search engines can read it).
+      (function () {
+        function fix() {
+          document.querySelectorAll('a[href^="post.html?slug="]').forEach(function (a) {
+            a.setAttribute("href", "articles/" + a.getAttribute("href").slice(15) + ".html");
+          });
+        }
+        fix();
+        new MutationObserver(fix).observe(document.documentElement, { childList: true, subtree: true });
+      })();
+    </script>
   </body>
 </html>

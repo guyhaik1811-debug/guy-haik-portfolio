@@ -32,6 +32,17 @@
       .post-hero img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
       @media (max-width: 680px) { .post-list-item.has-thumb { grid-template-columns: 1fr; gap: 1.1rem; } }
     </style>
+    <script>
+      // Points search engines to the static page of this article.
+      (function () {
+        var slug = new URLSearchParams(location.search).get("slug");
+        if (!slug || !/^[a-z0-9-]+$/.test(slug)) return;
+        var link = document.createElement("link");
+        link.rel = "canonical";
+        link.href = "https://guyhaik.com/articles/" + slug + ".html";
+        document.head.appendChild(link);
+      })();
+    </script>
   </head>
   <body>
     <div class="page-shell">
