@@ -85,14 +85,14 @@ export function renderPostCard(post) {
 }
 
 function postImageSrc(post) {
-  return `blog-images/${encodeURIComponent(post.slug)}.svg`;
+  return `post-img-${encodeURIComponent(post.slug)}.svg`;
 }
 
 export function renderPostListItem(post) {
   const displayTags = getDisplayTags(post.tags);
   const tags = displayTags.map((tag) => `<span class="tag">${tag}</span>`).join("");
   const href = `post.html?slug=${encodeURIComponent(post.slug)}`;
-  // The illustration is optional: if blog-images/<slug>.svg does not exist, the card falls back to text only.
+  // The illustration is optional: if post-img-<slug>.svg does not exist, the card falls back to text only.
   return `
     <article class="post-list-item has-thumb">
       <a class="post-thumb" href="${href}" tabindex="-1" aria-hidden="true"><img src="${postImageSrc(post)}" alt="" width="1200" height="630" loading="lazy" onerror="this.parentElement.remove()" /></a>

@@ -1498,7 +1498,7 @@ header.header {
   }
 }
 
-/* Article illustrations (blog-images/<slug>.svg), added December 2026 */
+/* Article illustrations (post-img-<slug>.svg), added December 2026 */
 .post-list-item.has-thumb {
   margin-bottom: 1.75rem;
   display: grid;
