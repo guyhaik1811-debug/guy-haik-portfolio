@@ -21,6 +21,17 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="styles/main.css" />
+      <style>
+      /* Article illustrations: post-img-<slug>.svg, December 2026 */
+      .post-list-item.has-thumb { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 1.75rem; align-items: start; padding: 1.5rem; margin-bottom: 1.75rem; }
+      .post-thumb { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+      .post-thumb img { display: block; width: 100%; height: auto; }
+      .post-list-body .tag-row { margin: 0.75rem 0 1rem 0; }
+      .post-list-body h2 { margin-top: 0.25rem; }
+      .post-hero { max-width: 800px; margin: 0 auto 2.5rem auto; }
+      .post-hero img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
+      @media (max-width: 680px) { .post-list-item.has-thumb { grid-template-columns: 1fr; gap: 1.1rem; } }
+    </style>
   </head>
   <body>
     <div class="page-shell">
@@ -39,5 +50,32 @@
       crossorigin="anonymous"
     ></script>
     <script type="module" src="scripts/post.js"></script>
+      <script>
+      // Adds the illustration under the article header. If post-img-<slug>.svg does not exist, nothing is added.
+      (function () {
+        var view = document.getElementById("post-view");
+        var slug = new URLSearchParams(location.search).get("slug");
+        if (!view || !slug) return;
+        var tried = false;
+        function add() {
+          var header = view.querySelector(".post-header");
+          if (!header || tried) return;
+          tried = true;
+          var img = new Image();
+          img.alt = "";
+          img.width = 1200;
+          img.height = 630;
+          img.onload = function () {
+            var fig = document.createElement("figure");
+            fig.className = "post-hero";
+            fig.appendChild(img);
+            header.insertAdjacentElement("afterend", fig);
+          };
+          img.src = "post-img-" + encodeURIComponent(slug) + ".svg";
+        }
+        new MutationObserver(add).observe(view, { childList: true });
+        add();
+      })();
+    </script>
   </body>
 </html>
