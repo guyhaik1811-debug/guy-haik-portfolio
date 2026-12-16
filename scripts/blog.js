@@ -38,6 +38,14 @@ async function initBlogPage() {
       const pinnedSlugs = ["why-are-we-always-waiting-to-start-living", "how-to-deal-with-an-angry-person"];
       const pinned = pinnedSlugs.map((slug) => posts.find((p) => p.slug === slug)).filter(Boolean);
       posts = [...pinned, ...posts.filter((p) => !pinnedSlugs.includes(p.slug))];
+      // Keep a series article next to its neighbour: [article, placed directly after].
+      const placeAfter = [["piaget-stages-what-held-up-and-what-did-not", "what-actually-motivates-a-student"]];
+      placeAfter.forEach(([slug, after]) => {
+        const item = posts.find((p) => p.slug === slug);
+        if (!item || !posts.some((p) => p.slug === after)) return;
+        posts = posts.filter((p) => p.slug !== slug);
+        posts.splice(posts.findIndex((p) => p.slug === after) + 1, 0, item);
+      });
       blogList.innerHTML = posts.map(renderPostListItem).join("");
     }
     
