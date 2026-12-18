@@ -34,6 +34,29 @@
       @media (max-width: 560px) { .trip-pair { grid-template-columns: 1fr; } }
     </style>
   <style>.trip-table-wrap{overflow-x:auto;margin:1rem 0}.trip-table{width:100%;border-collapse:collapse;font-size:.95rem}.trip-table th,.trip-table td{border:1px solid rgba(127,127,127,.35);padding:.5rem .6rem;text-align:left;vertical-align:top}.trip-table th{background:rgba(127,127,127,.12)}</style>
+<style>
+.tv-glance{margin:1.6rem 0;padding:1rem 1.2rem;border-radius:12px;border:1px solid rgba(184,115,51,.55);background:rgba(184,115,51,.08)}
+.tv-glance strong.tv-title{display:block;margin-bottom:.5rem}
+.tv-glance ul{margin:0;padding-left:1.1rem}.tv-glance li{margin:.3rem 0}
+.tv-route{margin:1.4rem 0}
+.tv-lane{display:flex;flex-wrap:wrap;align-items:stretch;gap:.5rem;margin:.6rem 0}
+.tv-lane-label{flex:0 0 100%;font-weight:700;font-size:.9rem;letter-spacing:.02em;opacity:.85}
+.tv-step{flex:1 1 150px;position:relative;padding:.6rem .75rem;border-radius:10px;border:1px solid rgba(128,128,128,.4);font-size:.9rem;line-height:1.35}
+.tv-step b{display:block;font-size:.95rem;margin-bottom:.15rem}
+.tv-step .tv-time{display:block;margin-top:.25rem;font-size:.82rem;opacity:.75}
+.tv-step.tv-goal{background:rgba(184,115,51,.14);border-color:rgba(184,115,51,.7)}
+.tv-step:not(:last-child)::after{content:"\2192";position:absolute;right:-.62rem;top:50%;transform:translateY(-50%);font-size:1rem;background:var(--tv-bg,#f6f0e4);padding:0 .05rem;opacity:.8;z-index:1}
+.tv-merge{text-align:center;font-size:1.3rem;opacity:.7;margin:.1rem 0}
+.tv-strip{margin:1.4rem 0 2.2rem}
+.tv-strip-title{font-weight:700;font-size:.9rem;margin-bottom:1.1rem;opacity:.85}
+.tv-bar{position:relative;height:14px;border-radius:7px;background:rgba(128,128,128,.25)}
+.tv-seg{position:absolute;top:0;bottom:0;border-radius:7px}
+.tv-mark{position:absolute;top:-6px;width:2px;height:26px;background:currentColor;opacity:.7}
+.tv-lbl{position:absolute;top:24px;transform:translateX(-50%);font-size:.78rem;line-height:1.2;text-align:center;width:90px;opacity:.9}
+.tv-lbl.up{top:-46px}
+.tv-cap{font-size:.85rem;opacity:.75;margin-top:4.6rem}.tv-lbl.l{transform:none;text-align:left;width:130px}.tv-lbl.r{transform:translateX(-100%);text-align:right;width:130px}
+@media (max-width:560px){.tv-step:not(:last-child)::after{content:"\2193";right:50%;top:auto;bottom:-.8rem;transform:translateX(50%)}.tv-lbl{width:70px;font-size:.7rem}}
+</style>
   </head>
   <body>
     <div class="page-shell">
@@ -47,9 +70,31 @@
           </header>
           <div class="rich-copy">
 <p>In my first week at an international school on Koh Samui I was given a flow chart and a list of documents for the visa and the work permit, and later a leaflet about health insurance. I do not name the school, and I do not publish the papers, because they carry its name, address and contact details. This guide puts what they said next to current public sources, checked in December 2026. The times are the school&#8217;s own estimates from April 2025.</p>
+<div class="tv-glance"><strong class="tv-title">At a glance</strong><ul>
+<li><strong>The path:</strong> a three-month Non-Immigrant B visa, then a teaching licence, a work permit and a one-year extension.</li>
+<li><strong>The wait:</strong> about a month for the school&#8217;s letter, then about 2 to 3 weeks if you apply from abroad, or about 45 days if you apply inside Thailand. These are my school&#8217;s own estimates from April 2025.</li>
+<li><strong>The papers:</strong> degree and transcript, a police certificate, proof of English, a bank statement of at least 30,000 baht, and passport photos.</li>
+<li><strong>Every 90 days:</strong> you report to immigration yourself. The school cannot do it for you.</li>
+<li><strong>Insurance:</strong> a 30-day wait for illness and up to 120 days for some conditions. Conditions you already had are not covered.</li>
+</ul></div>
+
 <h2>The route to a work visa, as my school described it</h2>
-<p>The flow chart showed two routes to a Non-Immigrant B visa for teachers. In the first, you apply inside Thailand. The school asks the provincial education office for a letter, which takes about a month, and immigration then needs about 45 days. In the second, you apply from abroad, either at an embassy or online as an e-visa. The same letter comes first, and the visa then takes about two to three weeks. Both routes give a three-month Non-B visa.</p>
-<p>After that, the school asks the Teachers&#8217; Council of Thailand for a temporary teaching licence (7 to 15 business days), then for a work permit (7 to 21 business days), and finally prepares a one-year visa extension, 45 days before the three months end.</p>
+<p>My school&#8217;s flow chart showed two routes to a Non-Immigrant B visa for teachers, and the steps that follow. The times are the school&#8217;s own estimates.</p>
+<div class="tv-route">
+<div class="tv-lane"><div class="tv-lane-label">Route 1: apply inside Thailand</div>
+<div class="tv-step"><b>A letter</b>The school asks the provincial education office.<span class="tv-time">about 1 month</span></div>
+<div class="tv-step"><b>Immigration</b>You apply at the immigration office.<span class="tv-time">about 45 days</span></div>
+<div class="tv-step tv-goal"><b>Non-B visa</b>Three months.</div></div>
+<div class="tv-lane"><div class="tv-lane-label">Route 2: apply from abroad</div>
+<div class="tv-step"><b>A letter</b>The same letter comes first.<span class="tv-time">about 1 month</span></div>
+<div class="tv-step"><b>Embassy or e-visa</b>You apply at an embassy or online.<span class="tv-time">about 2 to 3 weeks</span></div>
+<div class="tv-step tv-goal"><b>Non-B visa</b>Three months.</div></div>
+<div class="tv-merge">&#8595;</div>
+<div class="tv-lane"><div class="tv-lane-label">Then, with both routes</div>
+<div class="tv-step"><b>Teaching licence</b>Requested by the school from the Teachers&#8217; Council.<span class="tv-time">7 to 15 business days</span></div>
+<div class="tv-step"><b>Work permit</b>Applied for by the school.<span class="tv-time">7 to 21 business days</span></div>
+<div class="tv-step tv-goal"><b>One-year extension</b>Prepared 45 days before the three months end.</div></div>
+</div>
 <h2>Documents to prepare</h2>
 <ul>
 <li>Passport photos, 3 by 4 cm, 12 with a blue background and 6 with a white one.</li>
@@ -62,6 +107,11 @@
 </ul>
 <h2>The 90-day report and the re-entry permit</h2>
 <p>The back of the flow chart said that a teacher must report to immigration every 90 days, and that the school cannot do it for you. You can report up to 15 days before the 90 days end, with the TM.47 form and your passport at the immigration office on the island, or online. If you plan to travel abroad, you apply in person for a re-entry permit before you leave. A single permit lets you leave and return once while your visa is valid, and a multiple permit lets you do it several times. When you enter Thailand, check that the stamp in your passport matches the end date of your visa. I read this part through a machine translation, so the wording may be slightly off.</p>
+<div class="tv-strip"><div class="tv-strip-title">One 90-day report, as public sources describe it</div>
+<div class="tv-bar" style="margin:0 5%"><div class="tv-seg" style="left:0;width:68.2%;background:rgba(184,115,51,.4)"></div><div class="tv-seg" style="left:68.2%;width:31.8%;background:rgba(160,60,40,.45)"></div>
+<div class="tv-mark" style="left:0"></div><div class="tv-mark" style="left:68.2%"></div><div class="tv-mark" style="left:100%"></div>
+<div class="tv-lbl l" style="left:0">15 days before: you can report from here</div><div class="tv-lbl up" style="left:68.2%">Due date, day 90</div><div class="tv-lbl r" style="left:100%">7 days after: late</div></div>
+<div class="tv-cap">Reporting late yourself: a fine of 2,000 baht, according to two guides.</div></div>
 <h2>The health insurance</h2>
 <p>The leaflet came from a broker on the island. A line printed on it says that the insurance for teachers begins after the first week of school. It had five plans. Plans 1, 3, 4 and 5 are for ages 15 to 65, and plan 2 is for ages 66 to 70. I joined plan 3. The leaflet I kept does not show the price.</p>
 <h3>What plan 3 paid, by the leaflet</h3>
