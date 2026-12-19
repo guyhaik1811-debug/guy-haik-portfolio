@@ -33,12 +33,8 @@
       .post-hero { max-width: 800px; margin: 0 auto 2.5rem auto; }
       .post-hero img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
       @media (max-width: 680px) { .post-list-item.has-thumb { grid-template-columns: 1fr; gap: 1.1rem; } }
-      /* December 2026: tighter gap under the intro, and the illustration fills the card height */
+      /* December 2026: tighter gap under the intro */
       main.page .page-intro { padding-bottom: 0 !important; margin-bottom: 0.5rem !important; }
-      .post-list-item.has-thumb { align-items: stretch; }
-      .post-thumb { position: relative; align-self: stretch; min-height: 150px; }
-      .post-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-      @media (max-width: 680px) { .post-thumb { position: static; aspect-ratio: 1200 / 630; min-height: 0; } .post-thumb img { position: static; height: 100%; } }
     </style>
   </head>
   <body>
