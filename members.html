@@ -61,7 +61,7 @@
       .mb-side-r { display: block; width: calc(100% - 1.2rem); height: 150px; object-fit: cover; object-position: 55% center; border-radius: 14px; margin: 0.2rem 0.6rem 0.6rem; }
       @media (max-width: 1399px) { .mb-side-r[src^="members-nunchaku"] { height: auto; aspect-ratio: 2 / 1; object-position: 50% 10%; } .mb-side-r[src^="members-coffee"], .mb-side-r[src^="members-fashion"] { height: auto; aspect-ratio: 11 / 5; object-position: 50% 12%; } }
       @media (min-width: 1400px) {
-        #coffee, #fashion, #calisthenics { position: relative; }
+        #coffee, #calisthenics, #fashion { position: relative; }
         .mb-side-r { display: block; margin: 0; position: absolute; top: 0; left: calc(100% + 110px); width: 280px; height: 260px; object-fit: cover; object-position: 55% center; border-radius: 16px; opacity: 0.38; pointer-events: none; -webkit-mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
       }
       .mb-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin: 0 0 0.5rem; }
@@ -811,15 +811,15 @@
                         <div class="mb-item"><div class="mb-leaf mb-locked" id="coffee-nong-khai-riverside-restaurant" aria-describedby="brief-coffee-nong-khai-riverside-restaurant"><span class="mb-ico"><i class="fa-solid fa-lock"></i></span>Nong Khai, a riverside restaurant<span class="mb-tag">Members</span></div><span class="mb-brief" id="brief-coffee-nong-khai-riverside-restaurant">A high-level restaurant on the Mekong where I went many times in my last weeks in Nong Khai, with what to expect and the location on the map.</span></div>
                                       </div>
             </details>
-            <details id="fashion">
-              <summary><i class="fa-solid fa-chevron-right mb-arrow"></i><i class="fa-solid fa-user-tie mb-ico"></i>Fashion<span class="mb-tag">Coming soon</span></summary>
-              <img class="mb-side-r" src="members-fashion.jpg" alt="" aria-hidden="true" loading="lazy" style="object-position: 12% center;" />
-              <p class="mb-note">What to wear and how to wear it, from what I buy and use myself.</p>
-            </details>
             <details id="calisthenics">
               <summary><i class="fa-solid fa-chevron-right mb-arrow"></i><i class="fa-solid fa-dumbbell mb-ico"></i>Calisthenics and Nunchaku<span class="mb-tag">Coming soon</span></summary>
               <img class="mb-side-r" src="members-nunchaku.jpg" alt="" aria-hidden="true" loading="lazy" />
               <p class="mb-note">Progressions and routines I follow, step by step, and my nunchaku practice. General fitness information, not medical advice.</p>
+            </details>
+            <details id="fashion">
+              <summary><i class="fa-solid fa-chevron-right mb-arrow"></i><i class="fa-solid fa-user-tie mb-ico"></i>Fashion<span class="mb-tag">Coming soon</span></summary>
+              <img class="mb-side-r" src="members-fashion.jpg" alt="" aria-hidden="true" loading="lazy" style="object-position: 12% center;" />
+              <p class="mb-note">What to wear and how to wear it, from what I buy and use myself.</p>
             </details>
             <details>
               <summary><i class="fa-solid fa-chevron-right mb-arrow"></i><i class="fa-solid fa-compass mb-ico"></i>And more<span class="mb-tag">Coming soon</span></summary>
