@@ -14,11 +14,19 @@ tags:
 
 You buy something that turns out to be a mistake, and you hear yourself explaining why it was a good idea after all. Psychologists have a name for the discomfort behind that: cognitive dissonance. It is one of the best-known ideas in social psychology, and it is also a good example of why a famous result deserves a second look.
 
-This is an overview from my studies, rewritten from the linked sources. It is not advice about any specific decision.
+This article starts from my course notes (lesson of 1 May 2019) and then checks them against the linked sources. It is not advice about any specific decision.
 
 ## The idea
 
 Leon Festinger proposed the theory in 1957. In a 1959 paper, Festinger and Carlsmith [asked what happens to a person's private opinion if they are made to do or say something contrary to it](https://www.yorku.ca/pclassic/Festinger/index.htm). The theory predicts that people feel tension when their behavior and their belief do not match, and that they are motivated to reduce it, [usually by changing the attitude to fit the behavior](https://journals.sagepub.com/doi/10.1177/25152459231213375).
+
+## What my notes add
+
+My notes say that dissonance is a matter of degree, and that its strength depends on three things: how important the subject is to me, how many cognitions create the dissonance, and how many cognitions reduce it. The published version is a ratio. [Dissonance depends on the proportion of dissonant to consonant cognitions, not just their number](https://www.simplypsychology.org/cognitivedissonance.html). A smoker with many supporting beliefs feels less pressure than one with few.
+
+The notes list three ways to cope with it: change the behavior, change the cognition that creates the dissonance, or add a cognition that reduces it. In daily life the third is the most common, and it is what "explaining why it was a good idea after all" means.
+
+My notes also include a later revision of the theory, with four conditions for dissonance to appear: acting against an attitude in a way that may have a negative result, feeling responsible for it, physiological arousal, and blaming that arousal on the behavior. This is close to the New Look model. [Cooper and Fazio (1984) argued that dissonance is fostered by the foreseeable production of an aversive consequence, together with perceived responsibility for it](https://www.asc.ohio-state.edu/psychology/fazio/documents/EllithorpeEwoldsenFazio_SPPS_inpress.pdf). [The literature offers many clues that dissonance involves physiological arousal](https://pmc.ncbi.nlm.nih.gov/articles/PMC7101003). The step about attributing the arousal to the behavior I took from my notes only, and I did not find a source for it.
 
 ## The famous experiment
 
@@ -42,11 +50,12 @@ The everyday observation still rings true to me: people often justify what they 
 
 ## What I did not check
 
-I did not read the full 2023 replication paper, only its abstract and the Association for Psychological Science summary, and I did not look at other dissonance paradigms.
+My notes describe the same experiment with a different payment amount than the $1 and $20 in the published studies. I used the published figures. I did not read the full 2023 replication paper, only its abstract and the Association for Psychological Science summary, and I did not look at other dissonance paradigms.
 
 ## Sources
 
 - Festinger, L. (1957). *A Theory of Cognitive Dissonance*.
 - Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. *Journal of Abnormal and Social Psychology*, 58, 203–210.
 - Vaidis, D. C., Sleegers, W. W. A., et al. A multilab replication of the induced-compliance paradigm of cognitive dissonance. *Advances in Methods and Practices in Psychological Science*.
+- Cooper, J., & Fazio, R. H. (1984). A new look at dissonance theory.
 - Links in the text: Classics in the History of Psychology (York University), SAGE, Association for Psychological Science, Psychology Today.
