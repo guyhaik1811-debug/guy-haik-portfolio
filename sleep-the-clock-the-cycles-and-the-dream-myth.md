@@ -3,7 +3,7 @@ title: "Sleep: The Clock, the Cycles and the Dream Myth"
 slug: sleep-the-clock-the-cycles-and-the-dream-myth
 summary: "What decides when you feel sleepy, what the night looks like from the inside, and why the old rule that dreams only happen in REM sleep does not hold."
 author: Guy Haik
-publishedAt: 2026-12-20
+publishedAt: 2026-12-30
 draft: false
 tags: [psychology, sleep, rem, circadian-rhythm, cat-personal-development]
 ---
