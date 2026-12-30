@@ -38,8 +38,8 @@ async function initBlogPage() {
       const pinnedSlugs = ["why-are-we-always-waiting-to-start-living", "how-to-deal-with-an-angry-person"];
       const pinned = pinnedSlugs.map((slug) => posts.find((p) => p.slug === slug)).filter(Boolean);
       posts = [...pinned, ...posts.filter((p) => !pinnedSlugs.includes(p.slug))];
-      // Keep a series article next to its neighbour: [article, placed directly after].
-      const placeAfter = [["piaget-stages-what-held-up-and-what-did-not", "what-actually-motivates-a-student"], ["what-an-iq-score-measures-and-what-it-does-not", "what-actually-motivates-a-student"], ["sleep-the-clock-the-cycles-and-the-dream-myth", "what-actually-motivates-a-student"]];
+      // Series articles are placed directly after the motivation article. Last in this list ends up first. Articles from my own notes come first, then the ones from public sources.
+      const placeAfter = ["attachment-theory-what-the-strange-situation-shows", "piaget-stages-what-held-up-and-what-did-not", "what-an-iq-score-measures-and-what-it-does-not", "sleep-the-clock-the-cycles-and-the-dream-myth", "cognitive-dissonance-when-actions-and-beliefs-disagree", "defense-mechanisms-how-the-mind-protects-itself"].map((slug) => [slug, "what-actually-motivates-a-student"]);
       placeAfter.forEach(([slug, after]) => {
         const item = posts.find((p) => p.slug === slug);
         if (!item || !posts.some((p) => p.slug === after)) return;
